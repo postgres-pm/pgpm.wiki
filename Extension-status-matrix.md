@@ -4,3 +4,8 @@
 
 
 
+### Snippets
+
+```
+./exe/pgpm build <extname> --os rocky+epel-9 [--pgver=17|17.1]
+```
